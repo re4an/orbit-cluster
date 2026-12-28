@@ -1,0 +1,5 @@
+*
+!orbit/
+!orbit/**
+!run.py
+orbit/**/__pycache__/

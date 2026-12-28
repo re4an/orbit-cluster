@@ -1,0 +1,7 @@
+FROM python:3.12-slim
+WORKDIR /app
+COPY orbit/ orbit/
+COPY run.py .
+ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
+USER 65534:65534
+ENTRYPOINT ["python", "run.py", "join"]

@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+.pytest_cache/
+.orbit/
+*.sqlite3*
+*.db*
+*.so
+*.dylib
+*.dll
+.DS_Store
+.env
+Orbit-Replay.html
