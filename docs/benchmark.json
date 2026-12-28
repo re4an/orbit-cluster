@@ -1,0 +1,38 @@
+{
+  "system": "Linux",
+  "cpu_count": 9,
+  "python": "3.12.16",
+  "tasks": 180,
+  "trials": [
+    {
+      "workers": 1,
+      "durations_s": [
+        5.73,
+        6.3338,
+        6.5068
+      ],
+      "median_s": 6.3338,
+      "inside": 21205348
+    },
+    {
+      "workers": 4,
+      "durations_s": [
+        2.4266,
+        2.4462,
+        2.4303
+      ],
+      "median_s": 2.4303,
+      "inside": 21205348
+    },
+    {
+      "workers": 20,
+      "durations_s": [
+        1.4011,
+        1.5043,
+        1.5543
+      ],
+      "median_s": 1.5043,
+      "inside": 21205348
+    }
+  ]
+}

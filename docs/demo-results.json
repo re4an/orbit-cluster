@@ -1,0 +1,470 @@
+[
+  {
+    "id": 3,
+    "name": "Fractal animation",
+    "kind": "render",
+    "tasks": 240,
+    "elapsed": 65.4627,
+    "retries": 0,
+    "workers": [
+      {
+        "name": "node-01",
+        "tasks": 8,
+        "seconds": 15.5022
+      },
+      {
+        "name": "node-02",
+        "tasks": 11,
+        "seconds": 22.4369
+      },
+      {
+        "name": "node-03",
+        "tasks": 11,
+        "seconds": 19.1879
+      },
+      {
+        "name": "node-04",
+        "tasks": 15,
+        "seconds": 28.4278
+      },
+      {
+        "name": "node-05",
+        "tasks": 16,
+        "seconds": 27.579
+      },
+      {
+        "name": "node-06",
+        "tasks": 12,
+        "seconds": 21.5691
+      },
+      {
+        "name": "node-07",
+        "tasks": 10,
+        "seconds": 17.9663
+      },
+      {
+        "name": "node-08",
+        "tasks": 14,
+        "seconds": 26.9081
+      },
+      {
+        "name": "node-09",
+        "tasks": 11,
+        "seconds": 19.9627
+      },
+      {
+        "name": "node-10",
+        "tasks": 11,
+        "seconds": 22.9036
+      },
+      {
+        "name": "node-11",
+        "tasks": 13,
+        "seconds": 23.8759
+      },
+      {
+        "name": "node-12",
+        "tasks": 12,
+        "seconds": 22.0771
+      },
+      {
+        "name": "node-13",
+        "tasks": 9,
+        "seconds": 16.7751
+      },
+      {
+        "name": "node-14",
+        "tasks": 17,
+        "seconds": 31.7403
+      },
+      {
+        "name": "node-15",
+        "tasks": 18,
+        "seconds": 35.3826
+      },
+      {
+        "name": "node-16",
+        "tasks": 13,
+        "seconds": 24.9212
+      },
+      {
+        "name": "node-17",
+        "tasks": 10,
+        "seconds": 19.1692
+      },
+      {
+        "name": "node-18",
+        "tasks": 9,
+        "seconds": 18.2732
+      },
+      {
+        "name": "node-19",
+        "tasks": 10,
+        "seconds": 19.0102
+      },
+      {
+        "name": "node-20",
+        "tasks": 10,
+        "seconds": 19.4665
+      }
+    ],
+    "result": {
+      "frames": 240,
+      "width": 320,
+      "height": 180,
+      "fps": 10
+    }
+  },
+  {
+    "id": 2,
+    "name": "Digit recognition",
+    "kind": "digits",
+    "tasks": 320,
+    "elapsed": 78.5005,
+    "retries": 1,
+    "workers": [
+      {
+        "name": "node-01",
+        "tasks": 21,
+        "seconds": 37.7562
+      },
+      {
+        "name": "node-02",
+        "tasks": 20,
+        "seconds": 32.9149
+      },
+      {
+        "name": "node-03",
+        "tasks": 20,
+        "seconds": 36.3298
+      },
+      {
+        "name": "node-04",
+        "tasks": 13,
+        "seconds": 22.4213
+      },
+      {
+        "name": "node-05",
+        "tasks": 18,
+        "seconds": 28.8232
+      },
+      {
+        "name": "node-06",
+        "tasks": 14,
+        "seconds": 25.3484
+      },
+      {
+        "name": "node-07",
+        "tasks": 14,
+        "seconds": 23.3388
+      },
+      {
+        "name": "node-08",
+        "tasks": 17,
+        "seconds": 28.1925
+      },
+      {
+        "name": "node-09",
+        "tasks": 12,
+        "seconds": 19.8525
+      },
+      {
+        "name": "node-10",
+        "tasks": 19,
+        "seconds": 31.938
+      },
+      {
+        "name": "node-11",
+        "tasks": 14,
+        "seconds": 22.3584
+      },
+      {
+        "name": "node-12",
+        "tasks": 12,
+        "seconds": 18.5898
+      },
+      {
+        "name": "node-13",
+        "tasks": 15,
+        "seconds": 24.7081
+      },
+      {
+        "name": "node-14",
+        "tasks": 13,
+        "seconds": 22.5414
+      },
+      {
+        "name": "node-15",
+        "tasks": 15,
+        "seconds": 23.8332
+      },
+      {
+        "name": "node-16",
+        "tasks": 16,
+        "seconds": 27.4003
+      },
+      {
+        "name": "node-17",
+        "tasks": 15,
+        "seconds": 23.8524
+      },
+      {
+        "name": "node-18",
+        "tasks": 16,
+        "seconds": 26.9131
+      },
+      {
+        "name": "node-19",
+        "tasks": 20,
+        "seconds": 34.2099
+      },
+      {
+        "name": "node-20",
+        "tasks": 16,
+        "seconds": 27.3823
+      }
+    ],
+    "result": {
+      "images": 40960,
+      "accuracy": 0.9822509765625,
+      "confusion_matrix_actual_by_predicted": [
+        [
+          3918,
+          0,
+          1,
+          0,
+          0,
+          1,
+          8,
+          0,
+          26,
+          9
+        ],
+        [
+          0,
+          4067,
+          2,
+          2,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          4044,
+          8,
+          0,
+          3,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          4063,
+          0,
+          25,
+          0,
+          1,
+          23,
+          20
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          4158,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          33,
+          0,
+          4026,
+          32,
+          2,
+          1,
+          5
+        ],
+        [
+          21,
+          0,
+          0,
+          0,
+          0,
+          35,
+          3986,
+          0,
+          80,
+          30
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          4144,
+          0,
+          0
+        ],
+        [
+          11,
+          1,
+          0,
+          15,
+          0,
+          2,
+          97,
+          1,
+          3889,
+          85
+        ],
+        [
+          12,
+          0,
+          2,
+          17,
+          0,
+          4,
+          3,
+          1,
+          100,
+          3938
+        ]
+      ]
+    }
+  },
+  {
+    "id": 1,
+    "name": "Monte Carlo π",
+    "kind": "pi",
+    "tasks": 420,
+    "elapsed": 87.0111,
+    "retries": 0,
+    "workers": [
+      {
+        "name": "node-01",
+        "tasks": 18,
+        "seconds": 32.4543
+      },
+      {
+        "name": "node-02",
+        "tasks": 18,
+        "seconds": 29.8986
+      },
+      {
+        "name": "node-03",
+        "tasks": 17,
+        "seconds": 29.3333
+      },
+      {
+        "name": "node-04",
+        "tasks": 21,
+        "seconds": 34.2871
+      },
+      {
+        "name": "node-05",
+        "tasks": 19,
+        "seconds": 29.0569
+      },
+      {
+        "name": "node-06",
+        "tasks": 24,
+        "seconds": 39.4846
+      },
+      {
+        "name": "node-07",
+        "tasks": 19,
+        "seconds": 34.0356
+      },
+      {
+        "name": "node-08",
+        "tasks": 17,
+        "seconds": 30.8699
+      },
+      {
+        "name": "node-09",
+        "tasks": 28,
+        "seconds": 44.9124
+      },
+      {
+        "name": "node-10",
+        "tasks": 18,
+        "seconds": 30.4523
+      },
+      {
+        "name": "node-11",
+        "tasks": 23,
+        "seconds": 39.3592
+      },
+      {
+        "name": "node-12",
+        "tasks": 26,
+        "seconds": 44.8404
+      },
+      {
+        "name": "node-13",
+        "tasks": 26,
+        "seconds": 45.0104
+      },
+      {
+        "name": "node-14",
+        "tasks": 20,
+        "seconds": 32.3399
+      },
+      {
+        "name": "node-15",
+        "tasks": 15,
+        "seconds": 25.612
+      },
+      {
+        "name": "node-16",
+        "tasks": 19,
+        "seconds": 32.8363
+      },
+      {
+        "name": "node-17",
+        "tasks": 24,
+        "seconds": 41.597
+      },
+      {
+        "name": "node-18",
+        "tasks": 24,
+        "seconds": 39.9797
+      },
+      {
+        "name": "node-19",
+        "tasks": 20,
+        "seconds": 32.3933
+      },
+      {
+        "name": "node-20",
+        "tasks": 24,
+        "seconds": 39.4066
+      }
+    ],
+    "result": {
+      "samples": 63000000,
+      "inside": 49480980,
+      "pi": 3.141649523809524,
+      "absolute_error": 5.687021973077577e-05
+    }
+  }
+]
