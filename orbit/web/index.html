@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0b0e15" />
+    <title>Orbit · Cluster overview</title>
+    <link rel="icon" href="mark.svg" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap top">
+        <a href="#overview" class="brand"
+          ><img src="mark.svg" width="36" height="36" alt="" />Orbit</a
+        >
+        <nav id="nav"></nav>
+        <div class="top-right">
+          <span id="connection" role="status">Connecting</span>
+          <i class="divider"></i>
+          <button
+            data-cmd="guide"
+            data-icon="book"
+            class="plain"
+            title="Quick guide"
+            aria-label="Quick guide"
+          ></button>
+          <button
+            data-cmd="settings"
+            data-icon="settings"
+            class="plain"
+            title="Cluster settings"
+            aria-label="Cluster settings"
+          ></button>
+        </div>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="title">
+        <div>
+          <h1>Cluster overview</h1>
+          <span id="mode"></span>
+        </div>
+        <div id="actions"></div>
+      </div>
+      <div id="timeline" hidden></div>
+      <div id="notice" hidden></div>
+      <div id="overview">
+        <section class="metrics" aria-label="Cluster statistics"></section>
+        <div class="middle">
+          <section class="panel map">
+            <div class="heading">
+              <h2>Network topology</h2>
+              <div class="controls">
+                <button
+                  data-cmd="rotate"
+                  data-icon="rotate"
+                  aria-label="Toggle rotation"
+                  title="Toggle rotation"
+                ></button>
+                <button
+                  data-cmd="expand"
+                  data-icon="expand"
+                  aria-label="Expand topology"
+                  title="Expand topology"
+                ></button>
+              </div>
+            </div>
+            <div class="space">
+              <canvas
+                aria-label="Cluster map. Drag to orbit, select a laptop to inspect it. A table of nodes follows."
+              ></canvas>
+              <div id="tooltip" hidden></div>
+            </div>
+            <div class="foot">
+              <div id="legend"></div>
+              <div class="zoom">
+                <button data-cmd="minus" data-icon="minus" aria-label="Zoom out"></button>
+                <button data-cmd="reset" title="Reset view" aria-label="Reset view">100%</button>
+                <button data-cmd="plus" data-icon="plus" aria-label="Zoom in"></button>
+              </div>
+            </div>
+          </section>
+          <section class="panel jobs">
+            <div class="heading">
+              <h2 id="jobtitle">Active jobs</h2>
+              <a href="#jobs">View all <span data-icon="arrow"></span></a>
+            </div>
+            <div id="queue"></div>
+          </section>
+        </div>
+      </div>
+      <section class="panel tablebox">
+        <div class="heading">
+          <h2 id="tabletitle">Worker nodes</h2>
+          <div class="tools">
+            <label class="search"
+              ><span data-icon="search"></span
+              ><input
+                id="search"
+                type="search"
+                placeholder="Search nodes"
+                aria-label="Filter by text"
+            /></label>
+            <select id="filter" aria-label="Filter status"></select
+            ><a href="#nodes" id="all">View all <span data-icon="arrow"></span></a>
+          </div>
+        </div>
+        <div id="table"></div>
+      </section>
+      <footer><span>Orbit &nbsp; / &nbsp; v1.0</span><span id="clock"></span></footer>
+    </main>
+    <dialog aria-labelledby="modalTitle">
+      <div class="heading">
+        <h2 id="modalTitle"></h2>
+        <button data-cmd="close" data-icon="close" class="plain" aria-label="Close dialog"></button>
+      </div>
+      <div id="body"></div>
+    </dialog>
+    <div id="toast" role="status" hidden></div>
+    <script src="map.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
